@@ -1,16 +1,14 @@
-## Hi there 👋
+# SharkCluster
 
-<!--
-**sharkcluster/sharkcluster** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Managed cloud hosting control panel** for deploying and managing VPS servers on DigitalOcean, Contabo and OVHcloud.
 
-Here are some ideas to get you started:
+- Deploy apps from Git, ZIP uploads or Docker images (including Docker Compose)
+- One-click self-hosted apps: n8n, ERPNext, Chatwoot, FreeScout, Formbricks and more
+- MySQL, PostgreSQL, MongoDB and SQLite management
+- Backups, firewall manager, in-browser SSH, staging, Redis/Varnish caching, health alerts
+- Servers billed at the cloud provider's price, with no added platform fee
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 Website: https://sharkcluster.com
+📚 Docs: https://docs.sharkcluster.com
+▶️ YouTube: https://www.youtube.com/@SharkCluster
+💼 LinkedIn: https://www.linkedin.com/company/sharkcluster
