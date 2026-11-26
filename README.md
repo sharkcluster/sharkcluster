@@ -9,6 +9,9 @@
 - Servers billed at the cloud provider's price, with no added platform fee
 
 🌐 Website: https://sharkcluster.com
+
 📚 Docs: https://docs.sharkcluster.com
+
 ▶️ YouTube: https://www.youtube.com/@SharkCluster
+
 💼 LinkedIn: https://www.linkedin.com/company/sharkcluster
